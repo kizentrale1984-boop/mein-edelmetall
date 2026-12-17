@@ -1,58 +1,58 @@
 {
- "stand": "Donnerstag, 17.12.2026, 15:32 Uhr",
+ "stand": "Donnerstag, 17.12.2026, 15:35 Uhr",
  "gold": {
-  "preis": 3430.24,
+  "preis": 3432.53,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:28",
+  "zeit": "15:34",
   "datum": "17.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
   "preis": 48.54,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:28",
+  "zeit": "15:31",
   "datum": "17.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19490.93,
+  "preis": 19466.85,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:28",
+  "zeit": "15:35",
   "datum": "17.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 19098.42,
+  "preis": 19140.95,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "15:28",
+  "zeit": "15:34",
   "datum": "17.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6584.46,
+  "preis": 6576.34,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:28",
+  "zeit": "15:35",
   "datum": "17.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6584.46,
+  "preis": 6576.34,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:28",
+  "zeit": "15:35",
   "datum": "17.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3432.55,
-  "haendler": "MP Edelmetalle",
-  "zeit": "15:28",
+  "preis": 3430.58,
+  "haendler": "Heubach Edelmetalle",
+  "zeit": "15:31",
   "datum": "17.12.2026",
-  "link": "https://www.mp-edelmetalle.de/artikel/gold/14/gold-krugerrand-1oz-za"
+  "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 48.54,
+  "preis": 48.65,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:28",
+  "zeit": "15:34",
   "datum": "17.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
