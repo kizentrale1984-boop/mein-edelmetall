@@ -2,6 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mein Edelmetall</title>
 <meta name="theme-color" content="#1f2328">
+<script>try{if(localStorage.getItem("mein-edelmetall-sperre-v1"))document.documentElement.classList.add("locked")}catch(e){}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -33,6 +34,14 @@ h1{font-size:32px;line-height:1.05;margin:0 0 6px}
 .bar{border-radius:5px;width:34px;height:22px}
 .grp{font-size:13px;font-weight:600;color:var(--mu);text-transform:uppercase;letter-spacing:.06em;margin:22px 2px 0}
 .old{color:#b4532a}
+.lnk{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid #c9a227}
+.lock{display:none;position:fixed;inset:0;background:var(--bg);z-index:9;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center}
+.locked .lock{display:flex}.locked .w{display:none}
+.lock .ic{font-size:56px;line-height:1}
+.big{height:52px;padding:0 22px;border-radius:14px;border:0;background:var(--tot);color:#fff;font-size:17px;font-weight:600;cursor:pointer}
+.sm{background:none;border:0;color:var(--mu);font-size:14px;text-decoration:underline;cursor:pointer;padding:8px}
+.sec{margin-top:18px;background:var(--card);border-radius:16px;padding:16px 18px}
+.sec button{height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--ln);background:var(--btn);color:var(--ink);font-size:15px;cursor:pointer;margin-top:8px}
 .g{background:radial-gradient(circle at 35% 35%,#f6dc8b,#c9a227)}.si{background:radial-gradient(circle at 35% 35%,#f4f4f4,#a8adb3)}
 .val{font-size:20px;font-weight:700;white-space:nowrap}
 .det{color:var(--mu);font-size:14px;margin-top:8px}
@@ -41,11 +50,16 @@ h1{font-size:32px;line-height:1.05;margin:0 0 6px}
 .qty button{width:44px;height:44px;border-radius:10px;border:1px solid var(--ln);background:var(--btn);color:var(--ink);font-size:22px;cursor:pointer}
 input:focus-visible,button:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
 .foot{color:var(--mu);font-size:13px;margin-top:18px;line-height:1.55}
-</style></head><body><div class="w">
+</style></head><body>
+<div class="lock" id="lock" role="dialog" aria-label="App gesperrt"><div class="ic">🔒</div><div style="font-size:20px;font-weight:700">Mein Edelmetall ist gesperrt</div>
+<button type="button" class="big" id="unl">Mit Fingerabdruck entsperren</button><div class="det" id="lmsg"></div>
+<button type="button" class="sm" id="reset">Fingerabdruck geht nicht mehr? Sperre und Mengen zurücksetzen</button></div>
+<div class="w">
 <h1>Mein Edelmetall</h1>
 <div class="sub">Münzen und Barren · Ankaufspreise gold.de</div>
-<div class="total"><div class="l">Gesamtwert</div><div class="v" id="tot">–</div><div class="s" id="tots"></div></div>
+<div class="total"><div class="row"><div class="l">Gesamtwert</div><button type="button" id="ref" style="height:36px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:14px;cursor:pointer">↻ Aktualisieren</button></div><div class="v" id="tot">–</div><div class="s" id="tots"></div></div>
 <div id="cards"></div>
+<div class="sec"><div style="font-weight:600">Fingerabdruck-Sperre</div><div class="det" id="lst" style="margin-top:4px"></div><button type="button" id="ltog">…</button></div>
 <div class="foot" id="foot"></div>
 </div>
 <script>{
@@ -70,7 +84,7 @@ let h='';
 P.forEach(p=>{
  if(p.grp)h+='<div class="grp">'+p.grp+'</div>';
  h+='<div class="card"><div class="row"><div class="name"><span class="dot '+p.c+'"></span><span>'+p.n+'<br><span class="det" style="margin:0;font-weight:400">'+p.t+'</span></span></div><div class="val" id="v_'+p.k+'">–</div></div>'
-  +'<div class="det" id="d_'+p.k+'"></div>'
+  +'<div class="det" id="d_'+p.k+'"></div><a class="lnk" id="l_'+p.k+'" target="_blank" rel="noopener noreferrer" hidden></a>'
   +'<div class="qty"><label for="q_'+p.k+'">Anzahl '+p.e+':</label><button type="button" data-k="'+p.k+'" data-d="-1" aria-label="'+p.n+' eins weniger">−</button><input id="q_'+p.k+'" type="number" inputmode="decimal" min="0" step="1"><button type="button" data-k="'+p.k+'" data-d="1" aria-label="'+p.n+' eins mehr">+</button></div></div>';
 });
 $('cards').innerHTML=h;
@@ -82,15 +96,57 @@ function draw(){
   if(!d){el.textContent='Kurs lädt …';return}
   el.textContent=eur(d.preis)+' je Stück · '+d.haendler+(d.alt?' · letzter bekannter Preis'+(d.datum?' vom '+d.datum:''):'');
   el.className='det'+(d.alt?' old':'');
+  const a=$('l_'+p.k);if(d.link&&/^https:\/\//.test(d.link)){a.href=d.link;a.textContent='Zu '+d.haendler+' ›';a.hidden=false}else a.hidden=true;
   if(M[p.k])parts.push(num(M[p.k])+' × '+p.n.replace(' Münzbarren',' MB'));});
  $('tot').textContent=eur(tot);
  $('tots').textContent=parts.join(' · ')||'Noch keine Mengen eingetragen';
- $('foot').textContent='Kurse vom '+D.stand+' · jeweils der beste Ankäufer auf gold.de, täglich morgens aktualisiert. Fiji- und Cook-Islands-Münzbarren werden auf gold.de nicht einzeln angekauft, daher gilt der beste Preis für Silber-Münzbarren dieser Größe (ohne Motivbarren). Deine Mengen bleiben nur auf diesem Gerät gespeichert.';
+ $('foot').textContent='Kurse vom '+D.stand+' · jeweils der beste Ankäufer auf gold.de, stündlich von etwa 6 bis 22 Uhr aktualisiert, „Aktualisieren“ lädt den neuesten Stand. Fiji- und Cook-Islands-Münzbarren werden auf gold.de nicht einzeln angekauft, daher gilt der beste Preis für Silber-Münzbarren dieser Größe (ohne Motivbarren). Deine Mengen bleiben nur auf diesem Gerät gespeichert.';
 }
 function setQ(k,v){v=Math.max(0,+v||0);M[k]=v;save();draw();}
 P.forEach(p=>{const i=$('q_'+p.k);i.value=M[p.k];i.addEventListener('input',()=>setQ(p.k,i.value.replace(',','.')))});
 document.querySelectorAll('button[data-k]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k,inp=$('q_'+k);const v=Math.max(0,(M[k]||0)+(+b.dataset.d));inp.value=v;setQ(k,v);}));
 draw();
-fetch('preise.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('foot').textContent='Kurse konnten nicht geladen werden. Bitte Internetverbindung prüfen.'});
+function load(btn){const b=$('ref');b.disabled=true;b.textContent='lädt …';
+ return fetch('preise.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{const neu=j.stand!==D.stand;D=j;draw();b.textContent=btn?(neu?'✓ Neuer Stand':'✓ Schon aktuell'):'↻ Aktualisieren'})
+ .catch(()=>{b.textContent='↻ Aktualisieren';$('foot').textContent='Kurse konnten nicht geladen werden. Bitte Internetverbindung prüfen.'})
+ .finally(()=>{b.disabled=false;if(btn)setTimeout(()=>{b.textContent='↻ Aktualisieren'},2500)})}
+$('ref').addEventListener('click',()=>load(true));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(false)});
+load(false);
+
+// Fingerabdruck-Sperre (WebAuthn, nur auf diesem Gerät). Verdeckt die App, bis Fingerabdruck/Display-Sperre bestätigt ist.
+const LK='mein-edelmetall-sperre-v1',AWAY=60000;
+const b64=a=>btoa(String.fromCharCode(...new Uint8Array(a))),unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const rnd=n=>crypto.getRandomValues(new Uint8Array(n));
+let cred=null;try{cred=localStorage.getItem(LK)}catch(e){}
+let hiddenAt=0,busy=false;
+const root=document.documentElement;
+async function verify(){
+ if(busy)return false;busy=true;
+ try{await navigator.credentials.get({publicKey:{challenge:rnd(32),allowCredentials:[{type:'public-key',id:unb64(cred)}],userVerification:'required',timeout:60000}});return true}
+ catch(e){return false}finally{busy=false}
+}
+async function unlock(){$('lmsg').textContent='';if(await verify()){root.classList.remove('locked')}else{$('lmsg').textContent='Nicht entsperrt. Bitte nochmal tippen.'}}
+function lockUI(){
+ $('lst').textContent=cred?'Eingeschaltet: Beim Öffnen fragt die App nach deinem Fingerabdruck.':'Aus: Die App öffnet ohne Abfrage.';
+ $('ltog').textContent=cred?'Sperre ausschalten':'Mit Fingerabdruck sperren';
+}
+$('ltog').addEventListener('click',async()=>{
+ if(cred){if(await verify()){cred=null;try{localStorage.removeItem(LK)}catch(e){}}lockUI();return}
+ if(!window.PublicKeyCredential||!(await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable().catch(()=>false))){$('lst').textContent='Dieses Gerät oder dieser Browser bietet keine Fingerabdruck-Abfrage an.';return}
+ try{
+  const c=await navigator.credentials.create({publicKey:{challenge:rnd(32),rp:{name:'Mein Edelmetall'},user:{id:rnd(16),name:'Mein Edelmetall',displayName:'Mein Edelmetall'},
+   pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required',residentKey:'discouraged'},timeout:60000}});
+  cred=b64(c.rawId);localStorage.setItem(LK,cred);
+ }catch(e){$('lst').textContent='Einrichten abgebrochen.';return}
+ lockUI();
+});
+$('unl').addEventListener('click',unlock);
+$('reset').addEventListener('click',()=>{if(!confirm('Sperre ausschalten und alle eingetragenen Mengen auf diesem Gerät löschen?'))return;
+ try{localStorage.removeItem(LK);localStorage.removeItem(KEY)}catch(e){}location.reload()});
+document.addEventListener('visibilitychange',()=>{if(!cred)return;
+ if(document.hidden)hiddenAt=Date.now();else if(hiddenAt&&Date.now()-hiddenAt>AWAY){root.classList.add('locked');unlock()}});
+lockUI();
+if(cred){root.classList.add('locked');unlock()}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }</script></body></html>

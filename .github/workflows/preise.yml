@@ -1,7 +1,7 @@
 name: Preise aktualisieren
 on:
   schedule:
-    - cron: "5 7 * * *"   # täglich ca. 8:05 Uhr Winterzeit / 9:05 Sommerzeit (GitHub rechnet in UTC, oft einige Minuten später)
+    - cron: "17 5-20 * * *"   # stündlich, ca. 6:17 bis 21:17 Uhr Winterzeit (7:17-22:17 Sommerzeit); GitHub rechnet in UTC, oft einige Minuten später
   workflow_dispatch:
 permissions:
   contents: write

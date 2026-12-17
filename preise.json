@@ -1,51 +1,59 @@
 {
- "stand": "Donnerstag, 17.12.2026, 15:21 Uhr",
+ "stand": "Donnerstag, 17.12.2026, 15:32 Uhr",
  "gold": {
-  "preis": 3432.82,
+  "preis": 3430.24,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:16",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 48.63,
+  "preis": 48.54,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:16",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19476.49,
+  "preis": 19490.93,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:18",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 19136.22,
+  "preis": 19098.42,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "15:16",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6579.58,
+  "preis": 6584.46,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:18",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6579.58,
+  "preis": 6584.46,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:18",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3431.74,
-  "haendler": "Heubach Edelmetalle",
-  "zeit": "15:19",
-  "datum": "17.12.2026"
+  "preis": 3432.55,
+  "haendler": "MP Edelmetalle",
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.mp-edelmetalle.de/artikel/gold/14/gold-krugerrand-1oz-za"
  },
  "kr_silber": {
-  "preis": 48.63,
+  "preis": 48.54,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:16",
-  "datum": "17.12.2026"
+  "zeit": "15:28",
+  "datum": "17.12.2026",
+  "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
 }
