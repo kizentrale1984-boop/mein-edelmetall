@@ -57,7 +57,7 @@ input:focus-visible,button:focus-visible{outline:3px solid #c9a227;outline-offse
 <div class="w">
 <h1>Mein Edelmetall</h1>
 <div class="sub">Münzen und Barren · Ankaufspreise gold.de</div>
-<div class="total"><div class="l">Gesamtwert</div><div class="v" id="tot">–</div><div class="s" id="tots"></div></div>
+<div class="total"><div class="row"><div class="l">Gesamtwert</div><button type="button" id="ref" style="height:36px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:14px;cursor:pointer">↻ Aktualisieren</button></div><div class="v" id="tot">–</div><div class="s" id="tots"></div></div>
 <div id="cards"></div>
 <div class="sec"><div style="font-weight:600">Fingerabdruck-Sperre</div><div class="det" id="lst" style="margin-top:4px"></div><button type="button" id="ltog">…</button></div>
 <div class="foot" id="foot"></div>
@@ -100,13 +100,19 @@ function draw(){
   if(M[p.k])parts.push(num(M[p.k])+' × '+p.n.replace(' Münzbarren',' MB'));});
  $('tot').textContent=eur(tot);
  $('tots').textContent=parts.join(' · ')||'Noch keine Mengen eingetragen';
- $('foot').textContent='Kurse vom '+D.stand+' · jeweils der beste Ankäufer auf gold.de, täglich morgens aktualisiert. Fiji- und Cook-Islands-Münzbarren werden auf gold.de nicht einzeln angekauft, daher gilt der beste Preis für Silber-Münzbarren dieser Größe (ohne Motivbarren). Deine Mengen bleiben nur auf diesem Gerät gespeichert.';
+ $('foot').textContent='Kurse vom '+D.stand+' · jeweils der beste Ankäufer auf gold.de, stündlich von etwa 6 bis 22 Uhr aktualisiert, „Aktualisieren“ lädt den neuesten Stand. Fiji- und Cook-Islands-Münzbarren werden auf gold.de nicht einzeln angekauft, daher gilt der beste Preis für Silber-Münzbarren dieser Größe (ohne Motivbarren). Deine Mengen bleiben nur auf diesem Gerät gespeichert.';
 }
 function setQ(k,v){v=Math.max(0,+v||0);M[k]=v;save();draw();}
 P.forEach(p=>{const i=$('q_'+p.k);i.value=M[p.k];i.addEventListener('input',()=>setQ(p.k,i.value.replace(',','.')))});
 document.querySelectorAll('button[data-k]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k,inp=$('q_'+k);const v=Math.max(0,(M[k]||0)+(+b.dataset.d));inp.value=v;setQ(k,v);}));
 draw();
-fetch('preise.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;draw()}).catch(()=>{$('foot').textContent='Kurse konnten nicht geladen werden. Bitte Internetverbindung prüfen.'});
+function load(btn){const b=$('ref');b.disabled=true;b.textContent='lädt …';
+ return fetch('preise.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{const neu=j.stand!==D.stand;D=j;draw();b.textContent=btn?(neu?'✓ Neuer Stand':'✓ Schon aktuell'):'↻ Aktualisieren'})
+ .catch(()=>{b.textContent='↻ Aktualisieren';$('foot').textContent='Kurse konnten nicht geladen werden. Bitte Internetverbindung prüfen.'})
+ .finally(()=>{b.disabled=false;if(btn)setTimeout(()=>{b.textContent='↻ Aktualisieren'},2500)})}
+$('ref').addEventListener('click',()=>load(true));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load(false)});
+load(false);
 
 // Fingerabdruck-Sperre (WebAuthn, nur auf diesem Gerät). Verdeckt die App, bis Fingerabdruck/Display-Sperre bestätigt ist.
 const LK='mein-edelmetall-sperre-v1',AWAY=60000;
