@@ -1,13 +1,51 @@
 {
- "stand": "Donnerstag, 17.12.2026, 08:57 Uhr",
+ "stand": "Donnerstag, 17.12.2026, 15:21 Uhr",
  "gold": {
-  "preis": 3447.68,
+  "preis": 3432.82,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "08:52"
+  "zeit": "15:16",
+  "datum": "17.12.2026"
  },
  "silber": {
-  "preis": 48.56,
+  "preis": 48.63,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "08:52"
+  "zeit": "15:16",
+  "datum": "17.12.2026"
+ },
+ "mb_fiji_15kg": {
+  "preis": 19476.49,
+  "haendler": "Anlagegold24.de",
+  "zeit": "15:18",
+  "datum": "17.12.2026"
+ },
+ "barren_15kg": {
+  "preis": 19136.22,
+  "haendler": "Goldkontor Hamburg",
+  "zeit": "15:16",
+  "datum": "17.12.2026"
+ },
+ "mb_fiji_5kg": {
+  "preis": 6579.58,
+  "haendler": "Anlagegold24.de",
+  "zeit": "15:18",
+  "datum": "17.12.2026"
+ },
+ "mb_cook_5kg": {
+  "preis": 6579.58,
+  "haendler": "Anlagegold24.de",
+  "zeit": "15:18",
+  "datum": "17.12.2026"
+ },
+ "kr_gold": {
+  "preis": 3431.74,
+  "haendler": "Heubach Edelmetalle",
+  "zeit": "15:19",
+  "datum": "17.12.2026"
+ },
+ "kr_silber": {
+  "preis": 48.63,
+  "haendler": "Heubach Edelmetalle",
+  "zeit": "15:16",
+  "datum": "17.12.2026"
  }
 }
