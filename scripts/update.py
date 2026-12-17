@@ -4,7 +4,7 @@ Findet sich für einen Posten heute kein Angebot, bleibt sein letzter Preis steh
 import json, os, sys, datetime
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(__file__))
-from ankauf import hoechster
+from ankauf import hoechster, haendler_link
 
 # id: (stueckelung, art, anlageform, material, nur_produkt, plausibel_von, plausibel_bis)
 # anlageform 1 = Münzen, 2 = Münzbarren, 10 = Barren (Werte der gold.de-Verkaufen-Seiten)
@@ -35,10 +35,11 @@ for k, (st, art, anl, mat, prod, lo, hi) in POSTEN.items():
         key = (st, art, anl, mat, prod)
         if key not in cache:
             cache[key] = hoechster(st, art, anl, mat, prod)
+            cache[key]["link"] = haendler_link(cache[key].get("goto", ""))
         r = cache[key]
         if not lo < r["preis"] < hi:
             raise ValueError(f"unplausibel {r['preis']}")
-        out[k] = {"preis": r["preis"], "haendler": r["haendler"].replace("verschiedene Hersteller ", ""), "zeit": r["zeit"], "datum": heute}
+        out[k] = {"preis": r["preis"], "haendler": r["haendler"].replace("verschiedene Hersteller ", ""), "zeit": r["zeit"], "datum": heute, "link": r["link"]}
     except Exception as e:
         fehler.append(f"{k}: {e}")
         if k in alt and alt[k].get("preis"):
