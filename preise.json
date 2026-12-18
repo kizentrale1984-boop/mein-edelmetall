@@ -1,59 +1,59 @@
 {
- "stand": "Freitag, 18.12.2026, 12:46 Uhr",
+ "stand": "Freitag, 18.12.2026, 13:57 Uhr",
  "gold": {
-  "preis": 3406.77,
+  "preis": 3416.64,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:43",
+  "zeit": "13:55",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.75,
+  "preis": 47.84,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:43",
+  "zeit": "13:55",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19125.04,
+  "preis": 19163.57,
   "haendler": "Anlagegold24.de",
-  "zeit": "12:44",
+  "zeit": "13:56",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18777.04,
+  "preis": 18814.84,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "12:43",
+  "zeit": "13:55",
   "datum": "18.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6481.74,
+  "preis": 6494.79,
   "haendler": "Anlagegold24.de",
-  "zeit": "12:44",
+  "zeit": "13:56",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6481.74,
+  "preis": 6494.79,
   "haendler": "Anlagegold24.de",
-  "zeit": "12:44",
+  "zeit": "13:56",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3407.11,
+  "preis": 3414.87,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:43",
+  "zeit": "13:52",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.75,
-  "haendler": "Silber-Corner.de",
-  "zeit": "12:43",
+  "preis": 47.84,
+  "haendler": "Heubach Edelmetalle",
+  "zeit": "13:55",
   "datum": "18.12.2026",
-  "link": "https://www.silber-corner.de/kruegerrand-silber-1-unze-verschiedene-jahrgaenge?purchase=true"
+  "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
 }
