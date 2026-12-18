@@ -1,58 +1,58 @@
 {
- "stand": "Freitag, 18.12.2026, 10:53 Uhr",
+ "stand": "Freitag, 18.12.2026, 11:49 Uhr",
  "gold": {
-  "preis": 3404.47,
+  "preis": 3403.47,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "10:49",
+  "zeit": "11:46",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.61,
+  "preis": 47.69,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "10:49",
+  "zeit": "11:46",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19076.93,
+  "preis": 19105.79,
   "haendler": "Anlagegold24.de",
-  "zeit": "10:52",
+  "zeit": "11:48",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18720.32,
+  "preis": 18767.58,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "10:52",
+  "zeit": "11:46",
   "datum": "18.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6465.44,
+  "preis": 6475.22,
   "haendler": "Anlagegold24.de",
-  "zeit": "10:52",
+  "zeit": "11:48",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6465.44,
+  "preis": 6475.22,
   "haendler": "Anlagegold24.de",
-  "zeit": "10:52",
+  "zeit": "11:48",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3404.81,
+  "preis": 3403.81,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "10:49",
+  "zeit": "11:46",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.62,
+  "preis": 47.72,
   "haendler": "Silber-Corner.de",
-  "zeit": "10:49",
+  "zeit": "11:46",
   "datum": "18.12.2026",
   "link": "https://www.silber-corner.de/kruegerrand-silber-1-unze-verschiedene-jahrgaenge?purchase=true"
  }
