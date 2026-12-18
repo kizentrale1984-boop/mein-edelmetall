@@ -1,58 +1,58 @@
 {
- "stand": "Freitag, 18.12.2026, 14:57 Uhr",
+ "stand": "Freitag, 18.12.2026, 15:52 Uhr",
  "gold": {
-  "preis": 3405.13,
+  "preis": 3403.7,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "14:55",
+  "zeit": "15:49",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.66,
+  "preis": 47.67,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "14:55",
+  "zeit": "15:49",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19086.53,
+  "preis": 19081.72,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:56",
+  "zeit": "15:50",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18739.23,
+  "preis": 18734.49,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "14:55",
+  "zeit": "15:49",
   "datum": "18.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6468.68,
+  "preis": 6467.05,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:56",
+  "zeit": "15:50",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6468.68,
+  "preis": 6467.05,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:56",
+  "zeit": "15:50",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3408.31,
+  "preis": 3404.04,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "14:52",
+  "zeit": "15:49",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.66,
+  "preis": 47.67,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "14:55",
+  "zeit": "15:49",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
