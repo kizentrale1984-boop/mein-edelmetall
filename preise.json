@@ -1,58 +1,58 @@
 {
- "stand": "Freitag, 18.12.2026, 17:44 Uhr",
+ "stand": "Freitag, 18.12.2026, 18:41 Uhr",
  "gold": {
-  "preis": 3414.86,
+  "preis": 3418.35,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "17:40",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 48.0,
+  "preis": 48.21,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "17:40",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19230.95,
+  "preis": 19255.04,
   "haendler": "Anlagegold24.de",
-  "zeit": "17:42",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18885.74,
+  "preis": 18961.35,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "17:40",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6517.62,
+  "preis": 6525.79,
   "haendler": "Anlagegold24.de",
-  "zeit": "17:42",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6517.62,
+  "preis": 6525.79,
   "haendler": "Anlagegold24.de",
-  "zeit": "17:42",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3415.2,
+  "preis": 3418.69,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "17:40",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 48.0,
+  "preis": 48.21,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "17:40",
+  "zeit": "18:40",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
