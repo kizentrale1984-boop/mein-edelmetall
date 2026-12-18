@@ -1,58 +1,58 @@
 {
- "stand": "Freitag, 18.12.2026, 09:09 Uhr",
+ "stand": "Freitag, 18.12.2026, 09:56 Uhr",
  "gold": {
-  "preis": 3427.29,
+  "preis": 3421.17,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:04",
+  "zeit": "09:52",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.92,
+  "preis": 47.86,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:07",
+  "zeit": "09:52",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19206.89,
+  "preis": 19187.66,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:08",
+  "zeit": "09:54",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18852.65,
+  "preis": 18833.75,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "09:07",
+  "zeit": "09:52",
   "datum": "18.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6509.49,
+  "preis": 6502.96,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:08",
+  "zeit": "09:54",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6509.49,
+  "preis": 6502.96,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:08",
+  "zeit": "09:54",
   "datum": "18.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3427.63,
+  "preis": 3421.51,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:07",
+  "zeit": "09:52",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.92,
+  "preis": 47.86,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:04",
+  "zeit": "09:52",
   "datum": "18.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
