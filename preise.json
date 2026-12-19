@@ -1,58 +1,58 @@
 {
- "stand": "Samstag, 19.12.2026, 12:39 Uhr",
+ "stand": "Samstag, 19.12.2026, 13:51 Uhr",
  "gold": {
   "preis": 3424.96,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:37",
+  "zeit": "13:49",
   "datum": "19.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
   "preis": 48.26,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:37",
+  "zeit": "13:49",
   "datum": "19.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
   "preis": 19255.07,
   "haendler": "Anlagegold24.de",
-  "zeit": "12:38",
+  "zeit": "13:50",
   "datum": "19.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18904.64,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "12:37",
+  "zeit": "13:49",
   "datum": "19.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
   "preis": 6540.45,
   "haendler": "Anlagegold24.de",
-  "zeit": "12:38",
+  "zeit": "13:50",
   "datum": "19.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
   "preis": 6540.45,
   "haendler": "Anlagegold24.de",
-  "zeit": "12:38",
+  "zeit": "13:50",
   "datum": "19.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
   "preis": 3425.31,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:37",
+  "zeit": "13:46",
   "datum": "19.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
   "preis": 48.26,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "12:37",
+  "zeit": "13:49",
   "datum": "19.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/13779"
  }
