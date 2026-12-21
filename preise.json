@@ -1,58 +1,58 @@
 {
- "stand": "Montag, 21.12.2026, 08:28 Uhr",
+ "stand": "Montag, 21.12.2026, 10:05 Uhr",
  "gold": {
-  "preis": 3417.49,
+  "preis": 3410.58,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "08:25",
+  "zeit": "10:01",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.94,
+  "preis": 47.69,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "08:25",
+  "zeit": "10:01",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19298.36,
+  "preis": 19206.88,
   "haendler": "Anlagegold24.de",
-  "zeit": "08:27",
+  "zeit": "10:04",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18947.17,
+  "preis": 18885.74,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "08:25",
+  "zeit": "10:04",
   "datum": "21.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6555.19,
+  "preis": 6524.13,
   "haendler": "Anlagegold24.de",
-  "zeit": "08:27",
+  "zeit": "10:04",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6555.19,
+  "preis": 6524.13,
   "haendler": "Anlagegold24.de",
-  "zeit": "08:27",
+  "zeit": "10:04",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3416.74,
+  "preis": 3410.93,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "08:22",
+  "zeit": "10:01",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 48.09,
+  "preis": 47.92,
   "haendler": "Silber-Corner.de",
-  "zeit": "08:22",
+  "zeit": "10:04",
   "datum": "21.12.2026",
   "link": "https://www.silber-corner.de/kruegerrand-silber-1-unze-verschiedene-jahrgaenge?purchase=true"
  }
