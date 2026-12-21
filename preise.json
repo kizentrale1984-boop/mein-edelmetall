@@ -1,58 +1,58 @@
 {
- "stand": "Montag, 21.12.2026, 20:50 Uhr",
+ "stand": "Montag, 21.12.2026, 21:47 Uhr",
  "gold": {
-  "preis": 3382.03,
+  "preis": 3381.91,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "20:46",
+  "zeit": "21:46",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.09,
+  "preis": 46.96,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:48",
+  "zeit": "21:44",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
-  "preis": 18937.32,
+  "preis": 18884.39,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:48",
+  "zeit": "21:46",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18795.11,
   "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "20:48",
+  "zeit": "21:45",
   "datum": "21.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
-  "preis": 6429.3,
+  "preis": 6411.34,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:48",
+  "zeit": "21:46",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6429.3,
+  "preis": 6411.34,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:48",
+  "zeit": "21:46",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
   "preis": 3383.46,
   "haendler": "ESG Edelmetall-Service",
-  "zeit": "20:48",
+  "zeit": "21:42",
   "datum": "21.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/gold/?sku=10202209"
  },
  "kr_silber": {
-  "preis": 47.34,
+  "preis": 47.25,
   "haendler": "Silber-Corner.de",
-  "zeit": "20:46",
+  "zeit": "21:46",
   "datum": "21.12.2026",
   "link": "https://www.silber-corner.de/kruegerrand-silber-1-unze-verschiedene-jahrgaenge?purchase=true"
  }
