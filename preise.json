@@ -1,58 +1,58 @@
 {
- "stand": "Montag, 21.12.2026, 11:58 Uhr",
+ "stand": "Montag, 21.12.2026, 12:52 Uhr",
  "gold": {
-  "preis": 3405.06,
+  "preis": 3402.15,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "11:52",
+  "zeit": "12:49",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.72,
+  "preis": 47.71,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "11:55",
+  "zeit": "12:49",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19206.88,
+  "preis": 19206.89,
   "haendler": "Anlagegold24.de",
-  "zeit": "11:57",
+  "zeit": "12:50",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18857.38,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "11:55",
+  "zeit": "12:49",
   "datum": "21.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6527.41,
+  "preis": 6520.87,
   "haendler": "Anlagegold24.de",
-  "zeit": "11:57",
+  "zeit": "12:50",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6527.41,
+  "preis": 6520.87,
   "haendler": "Anlagegold24.de",
-  "zeit": "11:57",
+  "zeit": "12:50",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3403.25,
+  "preis": 3402.49,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "11:55",
+  "zeit": "12:49",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.89,
+  "preis": 47.92,
   "haendler": "Silber-Corner.de",
-  "zeit": "11:55",
+  "zeit": "12:49",
   "datum": "21.12.2026",
   "link": "https://www.silber-corner.de/kruegerrand-silber-1-unze-verschiedene-jahrgaenge?purchase=true"
  }
