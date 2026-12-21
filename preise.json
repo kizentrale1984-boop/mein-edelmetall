@@ -1,58 +1,58 @@
 {
- "stand": "Montag, 21.12.2026, 07:02 Uhr",
+ "stand": "Montag, 21.12.2026, 08:28 Uhr",
  "gold": {
-  "preis": 3423.93,
+  "preis": 3417.49,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "06:58",
+  "zeit": "08:25",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 48.2,
-  "haendler": "Anlagegold24.de",
-  "zeit": "07:01",
+  "preis": 47.94,
+  "haendler": "Heubach Edelmetalle",
+  "zeit": "08:25",
   "datum": "21.12.2026",
-  "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
+  "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19409.1,
+  "preis": 19298.36,
   "haendler": "Anlagegold24.de",
-  "zeit": "07:01",
+  "zeit": "08:27",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 19046.43,
+  "preis": 18947.17,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "06:58",
+  "zeit": "08:25",
   "datum": "21.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6592.8,
+  "preis": 6555.19,
   "haendler": "Anlagegold24.de",
-  "zeit": "07:01",
+  "zeit": "08:27",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6592.8,
+  "preis": 6555.19,
   "haendler": "Anlagegold24.de",
-  "zeit": "07:01",
+  "zeit": "08:27",
   "datum": "21.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3424.27,
+  "preis": 3416.74,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "06:58",
+  "zeit": "08:22",
   "datum": "21.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 48.31,
+  "preis": 48.09,
   "haendler": "Silber-Corner.de",
-  "zeit": "06:58",
+  "zeit": "08:22",
   "datum": "21.12.2026",
   "link": "https://www.silber-corner.de/kruegerrand-silber-1-unze-verschiedene-jahrgaenge?purchase=true"
  }
