@@ -1,58 +1,58 @@
 {
- "stand": "Dienstag, 22.12.2026, 14:01 Uhr",
+ "stand": "Dienstag, 22.12.2026, 15:07 Uhr",
  "gold": {
-  "preis": 3345.06,
+  "preis": 3353.95,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "13:58",
+  "zeit": "15:04",
   "datum": "22.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 45.84,
+  "preis": 45.8,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:01",
+  "zeit": "15:04",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
   "preis": 18417.53,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:01",
+  "zeit": "15:07",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18198.37,
   "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "14:00",
+  "zeit": "15:06",
   "datum": "22.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
   "preis": 6252.91,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:01",
+  "zeit": "15:07",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
   "preis": 6252.91,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:01",
+  "zeit": "15:07",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3345.4,
+  "preis": 3354.29,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "13:58",
+  "zeit": "15:04",
   "datum": "22.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 46.27,
+  "preis": 46.23,
   "haendler": "Anlagegold24.de",
-  "zeit": "14:01",
+  "zeit": "15:04",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
