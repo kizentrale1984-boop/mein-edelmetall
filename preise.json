@@ -1,58 +1,58 @@
 {
- "stand": "Dienstag, 22.12.2026, 09:59 Uhr",
+ "stand": "Dienstag, 22.12.2026, 10:54 Uhr",
  "gold": {
-  "preis": 3357.42,
-  "haendler": "Heubach Edelmetalle",
-  "zeit": "09:58",
+  "preis": 3352.3,
+  "haendler": "Goldvorsorge",
+  "zeit": "10:52",
   "datum": "22.12.2026",
-  "link": "https://www.heubach-edelmetalle.de/sr1/10351"
+  "link": "https://ankauf.goldvorsorge.at/1-oz-gold-maple-leaf.html?___store=ankauf_gvs_at_de"
  },
  "silber": {
-  "preis": 46.25,
+  "preis": 46.13,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:59",
+  "zeit": "10:52",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
-  "preis": 18571.61,
+  "preis": 18523.46,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:59",
+  "zeit": "10:52",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18266.61,
-  "haendler": "Goldkontor Hamburg",
-  "zeit": "09:58",
+  "preis": 18198.37,
+  "haendler": "gebraucht ESG Edelmetall-Service",
+  "zeit": "10:51",
   "datum": "22.12.2026",
-  "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
+  "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
-  "preis": 6305.23,
+  "preis": 6288.88,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:59",
+  "zeit": "10:52",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6305.23,
+  "preis": 6288.88,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:59",
+  "zeit": "10:52",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3357.76,
+  "preis": 3351.62,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:58",
+  "zeit": "10:52",
   "datum": "22.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 46.68,
+  "preis": 46.56,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:59",
+  "zeit": "10:52",
   "datum": "22.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
