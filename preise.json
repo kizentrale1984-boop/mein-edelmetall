@@ -1,58 +1,58 @@
 {
- "stand": "Mittwoch, 23.12.2026, 20:51 Uhr",
+ "stand": "Mittwoch, 23.12.2026, 21:48 Uhr",
  "gold": {
-  "preis": 3381.32,
+  "preis": 3386.75,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "20:49",
+  "zeit": "21:46",
   "datum": "23.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 46.73,
+  "preis": 46.89,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "20:49",
+  "zeit": "21:46",
   "datum": "23.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 18797.64,
+  "preis": 18869.86,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:50",
+  "zeit": "21:47",
   "datum": "23.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18469.83,
+  "preis": 18531.27,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "20:49",
+  "zeit": "21:46",
   "datum": "23.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
-  "preis": 6381.92,
+  "preis": 6406.43,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:50",
+  "zeit": "21:47",
   "datum": "23.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6381.92,
+  "preis": 6406.43,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:50",
+  "zeit": "21:47",
   "datum": "23.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3381.66,
+  "preis": 3387.09,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "20:49",
+  "zeit": "21:46",
   "datum": "23.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 46.88,
+  "preis": 47.05,
   "haendler": "Anlagegold24.de",
-  "zeit": "20:50",
+  "zeit": "21:47",
   "datum": "23.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
