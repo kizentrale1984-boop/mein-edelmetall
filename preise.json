@@ -1,58 +1,58 @@
 {
- "stand": "Donnerstag, 24.12.2026, 15:56 Uhr",
+ "stand": "Donnerstag, 24.12.2026, 16:54 Uhr",
  "gold": {
-  "preis": 3395.43,
+  "preis": 3398.87,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:52",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.48,
+  "preis": 47.61,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:52",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19125.11,
+  "preis": 19149.19,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:54",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18599.73,
   "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "15:54",
+  "zeit": "16:51",
   "datum": "24.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
-  "preis": 6493.17,
+  "preis": 6501.36,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:54",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6493.17,
+  "preis": 6501.36,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:54",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3395.77,
+  "preis": 3399.21,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "15:52",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.7,
+  "preis": 47.76,
   "haendler": "Anlagegold24.de",
-  "zeit": "15:54",
+  "zeit": "16:52",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
