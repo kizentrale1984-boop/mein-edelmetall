@@ -1,58 +1,58 @@
 {
- "stand": "Donnerstag, 24.12.2026, 18:47 Uhr",
+ "stand": "Donnerstag, 24.12.2026, 19:53 Uhr",
  "gold": {
-  "preis": 3392.18,
+  "preis": 3396.76,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "18:46",
+  "zeit": "19:52",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.48,
+  "preis": 47.6,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "18:46",
+  "zeit": "19:52",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19115.52,
+  "preis": 19163.67,
   "haendler": "Anlagegold24.de",
-  "zeit": "18:46",
+  "zeit": "19:53",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18599.73,
   "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "18:45",
+  "zeit": "19:51",
   "datum": "24.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
-  "preis": 6489.96,
+  "preis": 6506.31,
   "haendler": "Anlagegold24.de",
-  "zeit": "18:46",
+  "zeit": "19:53",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6489.96,
+  "preis": 6506.31,
   "haendler": "Anlagegold24.de",
-  "zeit": "18:46",
+  "zeit": "19:53",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3392.52,
+  "preis": 3397.1,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "18:46",
+  "zeit": "19:52",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.66,
+  "preis": 47.78,
   "haendler": "Anlagegold24.de",
-  "zeit": "18:46",
+  "zeit": "19:53",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
