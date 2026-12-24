@@ -1,58 +1,58 @@
 {
- "stand": "Donnerstag, 24.12.2026, 19:53 Uhr",
+ "stand": "Donnerstag, 24.12.2026, 20:49 Uhr",
  "gold": {
-  "preis": 3396.76,
+  "preis": 3396.91,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "19:52",
+  "zeit": "20:46",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
   "preis": 47.6,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "19:52",
+  "zeit": "20:46",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/12630"
  },
  "mb_fiji_15kg": {
-  "preis": 19163.67,
+  "preis": 19168.49,
   "haendler": "Anlagegold24.de",
-  "zeit": "19:53",
+  "zeit": "20:49",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18599.73,
   "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "19:51",
+  "zeit": "20:48",
   "datum": "24.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
-  "preis": 6506.31,
+  "preis": 6507.95,
   "haendler": "Anlagegold24.de",
-  "zeit": "19:53",
+  "zeit": "20:49",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6506.31,
+  "preis": 6507.95,
   "haendler": "Anlagegold24.de",
-  "zeit": "19:53",
+  "zeit": "20:49",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3397.1,
+  "preis": 3397.25,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "19:52",
+  "zeit": "20:46",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.78,
+  "preis": 47.79,
   "haendler": "Anlagegold24.de",
-  "zeit": "19:53",
+  "zeit": "20:46",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
