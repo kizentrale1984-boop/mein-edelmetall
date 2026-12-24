@@ -1,58 +1,58 @@
 {
- "stand": "Donnerstag, 24.12.2026, 09:16 Uhr",
+ "stand": "Donnerstag, 24.12.2026, 10:01 Uhr",
  "gold": {
-  "preis": 3418.69,
+  "preis": 3422.64,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:13",
+  "zeit": "09:58",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 47.66,
+  "preis": 47.81,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:14",
+  "zeit": "09:59",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
-  "preis": 19178.03,
+  "preis": 19245.43,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:14",
+  "zeit": "10:00",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18599.73,
   "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "09:15",
+  "zeit": "10:00",
   "datum": "24.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10201717"
  },
  "mb_fiji_5kg": {
-  "preis": 6511.11,
+  "preis": 6533.99,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:14",
+  "zeit": "10:00",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_cook_5kg": {
-  "preis": 6511.11,
+  "preis": 6533.99,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:14",
+  "zeit": "10:00",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3419.03,
+  "preis": 3422.98,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "09:13",
+  "zeit": "09:58",
   "datum": "24.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
-  "preis": 47.86,
+  "preis": 48.03,
   "haendler": "Anlagegold24.de",
-  "zeit": "09:14",
+  "zeit": "10:00",
   "datum": "24.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
