@@ -14,6 +14,7 @@ POSTEN = {
     "mb_fiji_15kg": ("15 kg", 0,   2,  "silber", "Münzbarren", 3000, 200000),  # gold.de: Münzbarren, verschiedene Hersteller
     "barren_15kg":  ("15 kg", 0,   10, "silber", None,         3000, 200000),  # kein Degussa-15-kg-Angebot, bester 15-kg-Silberbarren
     "mb_fiji_5kg":  ("5 kg",  0,   2,  "silber", "Münzbarren", 1000, 70000),   # ohne Motiv-Barren wie "Arche Noah"
+    "mb_fiji_1kg":  ("1 kg",  0,   2,  "silber", "Münzbarren", 200,  14000),   # verschiedene Hersteller, ohne Motiv-Barren
     "mb_cook_5kg":  ("5 kg",  0,   2,  "silber", "Münzbarren", 1000, 70000),
     "kr_gold":      ("1 oz",  30,  1,  "gold",   None,         500,  20000),   # Krügerrand Gold
     "kr_silber":    ("1 oz",  362, 1,  "silber", None,         5,    1000),    # Krügerrand Silber
