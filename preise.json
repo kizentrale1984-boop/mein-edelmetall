@@ -1,65 +1,65 @@
 {
- "stand": "Sonntag, 27.12.2026, 13:54 Uhr",
+ "stand": "Sonntag, 27.12.2026, 14:50 Uhr",
  "gold": {
   "preis": 3401.14,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "13:52",
+  "zeit": "14:46",
   "datum": "27.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
   "preis": 47.55,
   "haendler": "Anlagegold24.de",
-  "zeit": "13:52",
+  "zeit": "14:48",
   "datum": "27.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
   "preis": 19115.54,
   "haendler": "Anlagegold24.de",
-  "zeit": "13:52",
+  "zeit": "14:48",
   "datum": "27.12.2026",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
   "preis": 18767.58,
   "haendler": "Goldkontor Hamburg",
-  "zeit": "13:52",
+  "zeit": "14:46",
   "datum": "27.12.2026",
   "link": "https://feingoldhandel.de/silberbarren-15-kilogramm-feinsilber"
  },
  "mb_fiji_5kg": {
   "preis": 6489.97,
   "haendler": "Anlagegold24.de",
-  "zeit": "13:52",
+  "zeit": "14:48",
   "datum": "27.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_fiji_1kg": {
   "preis": 1396.0,
   "haendler": "Leihhaus Lohmann",
-  "zeit": "13:51",
+  "zeit": "14:48",
   "datum": "27.12.2026",
   "link": "https://leihhaus-lohmann-berlin.de/silber-goldbarren-ankauf.php"
  },
  "mb_cook_5kg": {
   "preis": 6489.97,
   "haendler": "Anlagegold24.de",
-  "zeit": "13:52",
+  "zeit": "14:48",
   "datum": "27.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
   "preis": 3401.48,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "13:52",
+  "zeit": "14:46",
   "datum": "27.12.2026",
   "link": "https://www.heubach-edelmetalle.de/sr1/9494"
  },
  "kr_silber": {
   "preis": 47.66,
   "haendler": "Anlagegold24.de",
-  "zeit": "13:52",
+  "zeit": "14:48",
   "datum": "27.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
