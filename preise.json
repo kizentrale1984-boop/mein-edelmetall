@@ -1,66 +1,66 @@
 {
- "stand": "Dienstag, 29.12.2026, 22:11 Uhr",
+ "stand": "Mittwoch, 30.12.2026, 13:47 Uhr",
  "gold": {
-  "preis": 3334.33,
-  "haendler": "ESG Edelmetall-Service",
-  "zeit": "22:06",
-  "datum": "29.12.2026",
-  "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/gold/?sku=10201937"
+  "preis": 3326.16,
+  "haendler": "Heubach Edelmetalle",
+  "zeit": "13:46",
+  "datum": "30.12.2026",
+  "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 46.34,
+  "preis": 46.08,
   "haendler": "Anlagegold24.de",
-  "zeit": "22:09",
-  "datum": "29.12.2026",
+  "zeit": "13:46",
+  "datum": "30.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
-  "preis": 18647.39,
-  "haendler": "gebraucht ESG Edelmetall-Service",
-  "zeit": "22:06",
-  "datum": "29.12.2026",
-  "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10206726"
+  "preis": 18533.24,
+  "haendler": "Anlagegold24.de",
+  "zeit": "13:46",
+  "datum": "30.12.2026",
+  "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18647.39,
+  "preis": 18306.15,
   "haendler": "Valcambi LBMA-zertifiziert ESG Edelmetall-Service",
-  "zeit": "22:06",
-  "datum": "29.12.2026",
+  "zeit": "13:45",
+  "datum": "30.12.2026",
   "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10206220"
  },
  "mb_fiji_5kg": {
-  "preis": 6328.35,
+  "preis": 6292.41,
   "haendler": "Anlagegold24.de",
-  "zeit": "22:09",
-  "datum": "29.12.2026",
+  "zeit": "13:46",
+  "datum": "30.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_fiji_1kg": {
   "preis": 1371.0,
   "haendler": "Leihhaus Lohmann",
-  "zeit": "22:09",
-  "datum": "29.12.2026",
+  "zeit": "13:45",
+  "datum": "30.12.2026",
   "link": "https://leihhaus-lohmann-berlin.de/silber-goldbarren-ankauf.php"
  },
  "mb_cook_5kg": {
-  "preis": 6328.35,
+  "preis": 6292.41,
   "haendler": "Anlagegold24.de",
-  "zeit": "22:09",
-  "datum": "29.12.2026",
+  "zeit": "13:46",
+  "datum": "30.12.2026",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3354.33,
-  "haendler": "ESG Edelmetall-Service",
-  "zeit": "22:06",
-  "datum": "29.12.2026",
-  "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/gold/?sku=10202209"
+  "preis": 3319.32,
+  "haendler": "MP Edelmetalle",
+  "zeit": "13:44",
+  "datum": "30.12.2026",
+  "link": "https://www.mp-edelmetalle.de/artikel/gold/14/gold-krugerrand-1oz-za"
  },
  "kr_silber": {
-  "preis": 46.42,
+  "preis": 46.16,
   "haendler": "Anlagegold24.de",
-  "zeit": "22:10",
-  "datum": "29.12.2026",
+  "zeit": "13:46",
+  "datum": "30.12.2026",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
 }
