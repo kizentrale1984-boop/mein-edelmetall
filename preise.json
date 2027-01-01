@@ -1,66 +1,66 @@
 {
- "stand": "Donnerstag, 31.12.2026, 21:30 Uhr",
+ "stand": "Freitag, 01.01.2027, 14:37 Uhr",
  "gold": {
-  "preis": 3394.67,
+  "preis": 3387.51,
   "haendler": "Heubach Edelmetalle",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
+  "zeit": "14:34",
+  "datum": "01.01.2027",
   "link": "https://www.heubach-edelmetalle.de/sr1/10351"
  },
  "silber": {
-  "preis": 48.37,
+  "preis": 48.47,
   "haendler": "Anlagegold24.de",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
+  "zeit": "14:34",
+  "datum": "01.01.2027",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Maple-Leaf-verschiedene-Jahrgaenge.html?p=502"
  },
  "mb_fiji_15kg": {
-  "preis": 19394.98,
+  "preis": 19423.83,
   "haendler": "Anlagegold24.de",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
+  "zeit": "14:37",
+  "datum": "01.01.2027",
   "link": "https://www.anlagegold24.de/15000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "barren_15kg": {
-  "preis": 18679.66,
-  "haendler": "Heraeus LBMA-zertifiziert, 19 % MwSt., gegossen GoldSilberShop.de",
-  "zeit": "21:27",
-  "datum": "31.12.2026",
-  "link": "https://www.goldsilbershop.de/ankauf/urlBasket?p%5BAG-B-HER-001%5D=1&subid=gold.de"
+  "preis": 18750.1,
+  "haendler": "Valcambi LBMA-zertifiziert ESG Edelmetall-Service",
+  "zeit": "14:36",
+  "datum": "01.01.2027",
+  "link": "https://www.scheideanstalt.de/aktuelle-ankaufskurse/silber/?sku=10206220"
  },
  "mb_fiji_5kg": {
-  "preis": 6584.97,
+  "preis": 6594.76,
   "haendler": "Anlagegold24.de",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
+  "zeit": "14:37",
+  "datum": "01.01.2027",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "mb_fiji_1kg": {
   "preis": 1417.0,
   "haendler": "Leihhaus Lohmann",
-  "zeit": "21:27",
-  "datum": "31.12.2026",
+  "zeit": "14:36",
+  "datum": "01.01.2027",
   "link": "https://leihhaus-lohmann-berlin.de/silber-goldbarren-ankauf.php"
  },
  "mb_cook_5kg": {
-  "preis": 6584.97,
+  "preis": 6594.76,
   "haendler": "Anlagegold24.de",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
+  "zeit": "14:37",
+  "datum": "01.01.2027",
   "link": "https://www.anlagegold24.de/5000-Gramm-Silber-Muenzbarren-verschiedene-Hersteller.html?p=502"
  },
  "kr_gold": {
-  "preis": 3395.01,
-  "haendler": "Heubach Edelmetalle",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
-  "link": "https://www.heubach-edelmetalle.de/sr1/9494"
+  "preis": 3389.2,
+  "haendler": "MP Edelmetalle",
+  "zeit": "14:37",
+  "datum": "01.01.2027",
+  "link": "https://www.mp-edelmetalle.de/artikel/gold/14/gold-krugerrand-1oz-za"
  },
  "kr_silber": {
-  "preis": 48.35,
+  "preis": 48.45,
   "haendler": "Anlagegold24.de",
-  "zeit": "21:28",
-  "datum": "31.12.2026",
+  "zeit": "14:37",
+  "datum": "01.01.2027",
   "link": "https://www.anlagegold24.de/1-oz-Silber-Kruegerrand-verschiedene-Jahrgaenge.html?p=502"
  }
 }
